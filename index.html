@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Box</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav>
+        <div class="TV">
+          <img src="./assets/tv.svg" alt="" class="tv" />
+          <h3>MovieBox</h3>
+        </div>
+
+        <div class="search-container">
+          <input
+            type="text"
+            name=""
+            id="search"
+            placeholder="What do you want to watch?"
+          />
+          <img src="./assets/Search icon.svg" alt="" class="search" />
+        </div>
+
+        <div class="sign-in">
+          <h3>Sign in</h3>
+          <img src="./assets/Menu.svg" alt="" class="tv" />
+        </div>
+      </nav>
+
+      <div class="hero-content">
+        <div class="content">
+          <p class="heading">John Wick 3 : Parabellum</p>
+          <div class="ratings">
+            <div class="imbd">
+              <img src="./assets/imbd.svg" alt="" />
+              <p>86.0 / 100</p>
+            </div>
+            <div class="tomato">
+              <img src="./assets/tomato.svg" alt="" />
+              <p>97%</p>
+            </div>
+          </div>
+          <p class="summary">
+            John Wick is on the run after killing a member of the international
+            assassins' guild, and with a $14 million price tag on his head, he
+            is the target of hit men and women everywhere.
+          </p>
+        </div>
+        <div>
+          <button>
+            <img src="./assets/play.svg" alt="play" class="play" />Watch trailer
+          </button>
+        </div>
+        <div class="pagination">
+          <span class="number">1</span>
+          <span class="number">2</span>
+          <span class="number active">3</span>
+          <span class="number">4</span>
+          <span class="number">5</span>
+        </div>
+      </div>
+    </header>
+
+    <section class="featured">
+      <div class="featured-header">
+        <div class="featured-movie">
+          <h2>Featured Movie</h2>
+          <div class="see-more">
+            <span>See more</span>
+            <img src="./assets/see-more-icon.svg" alt="" />
+          </div>
+          <!-- <div class="left"><img src="./assets/left.svg" alt="" /></div> -->
+        </div>
+
+        <div class="movie-list">
+          <div class="movie-card">
+            <div class="fav">
+              <!-- <img src="./assets/Favorite.svg" alt="" class="favorite" /> -->
+              <img
+                src="./assets/stranger things.png"
+                alt="Stranger things"
+                class="movie"
+              />
+            </div>
+            <div class="about">
+              <p class="text">USA, 2016 - Current</p>
+              <h3 class="title">Stranger Things</h3>
+              <div class="movie-rating">
+                <div class="rating-item">
+                  <img src="./assets/imbd.svg" alt="IMDb" />
+                  <p>86.0 / 100</p>
+                </div>
+                <div class="rating-item">
+                  <img src="./assets/tomato.svg" alt="Rotten Tomatoes" />
+                  <p>97%</p>
+                </div>
+              </div>
+
+              <p class="genre">Action, Adventure / Horror</p>
+            </div>
+          </div>
+
+          <div class="movie-card">
+            <img src="./assets/Batman.png" alt="" class="movie" />
+            <div class="about">
+              <p class="text">USA, 2005</p>
+              <h3 class="title">Batman Begins</h3>
+              <div class="movie-rating">
+                <div class="rating-item">
+                  <img src="./assets/imbd.svg" alt="IMDb" />
+                  <p>82.0 / 100</p>
+                </div>
+                <div class="rating-item">
+                  <img src="./assets/tomato.svg" alt="Rotten Tomatoes" />
+                  <p>70%</p>
+                </div>
+              </div>
+              <p class="genre">Action, Adventure</p>
+            </div>
+          </div>
+
+          <div class="movie-card">
+            <img src="./assets/Spiderman.png" alt="" class="movie" />
+            <div class="about">
+              <p class="text">USA, 2018</p>
+              <h3 class="title">Spider-Man : Into The Spider Verse</h3>
+              <div class="movie-rating">
+                <div class="rating-item">
+                  <img src="./assets/imbd.svg" alt="IMDb" />
+                  <p>84.0 / 100</p>
+                </div>
+                <div class="rating-item">
+                  <img src="./assets/tomato.svg" alt="Rotten Tomatoes" />
+                  <p>87%</p>
+                </div>
+              </div>
+              <p class="genre">Animation, Action, Adventure</p>
+            </div>
+          </div>
+
+          <div class="movie-card">
+            <img src="./assets/Dunkirk.png" alt="" class="movie" />
+            <div class="about">
+              <p class="text">USA, 2017</p>
+              <h3 class="title">Dunkirk</h3>
+              <div class="movie-rating">
+                <div class="rating-item">
+                  <img src="./assets/imbd.svg" alt="IMDb" />
+                  <p>78.0 / 100</p>
+                </div>
+                <div class="rating-item">
+                  <img src="./assets/tomato.svg" alt="Rotten Tomatoes" />
+                  <p>94%</p>
+                </div>
+              </div>
+              <p class="genre">Action, Drama, History</p>
+              <!-- <div class="right"><img src="./assets/right.svg" alt="" /></div> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured">
+      <div class="featured-movie">
+        <h2>New Arrival</h2>
+        <div class="see-more">
+          <span>See more</span>
+          <img src="./assets/see-more-icon.svg" alt="" />
+        </div>
+      </div>
+
+      <div class="movie-list">
+        <div class="movie-card">
+          <img src="./assets/Dune.png" alt="" class="movie" />
+          <div class="about">
+            <p class="text">USA, 2021</p>
+            <h3 class="title">Dune</h3>
+            <div class="movie-rating">
+              <div class="rating-item">
+                <img src="./assets/imbd.svg" alt="IMDb" />
+                <p>84.0 / 100</p>
+              </div>
+              <div class="rating-item">
+                <img src="./assets/tomato.svg" alt="Rotten Tomatoes" />
+                <p>75%</p>
+              </div>
+            </div>
+            <p class="genre">Action, Adventure, Drama</p>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="./assets/No time to die.png" alt="" class="movie" />
+          <div class="about">
+            <p class="text">USA, 2021</p>
+            <h3 class="title">No Time To Die</h3>
+            <div class="movie-rating">
+              <div class="rating-item">
+                <img src="./assets/imbd.svg" alt="IMDb" />
+                <p>76.0 / 100</p>
+              </div>
+              <div class="rating-item">
+                <img src="./assets/tomato.svg" alt="Rotten Tomatoes" />
+                <p>68%</p>
+              </div>
+            </div>
+            <p class="genre">Action, Adventure, Thriller</p>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="./assets/shang chi.png" alt="" class="movie" />
+          <div class="about">
+            <p class="text">USA, 2021</p>
+            <h3 class="title">Shang-Chi and the Legend of the Ten Rings</h3>
+            <div class="movie-rating">
+              <div class="rating-item">
+                <img src="./assets/imbd.svg" alt="IMDb" />
+                <p>79.0 / 100</p>
+              </div>
+              <div class="rating-item">
+                <img src="./assets/tomato.svg" alt="Rotten Tomatoes" />
+                <p>71%</p>
+              </div>
+            </div>
+            <p class="genre">Action, Adventure, Fantasy</p>
+          </div>
+        </div>
+
+        <div class="movie-card">
+          <img src="./assets/Don't breathe.png" alt="" class="movie" />
+          <div class="about">
+            <p class="text">USA, 2021</p>
+            <h3 class="title">Don't Breathe 2</h3>
+            <div class="movie-rating">
+              <div class="rating-item">
+                <img src="./assets/imbd.svg" alt="IMDb" />
+                <p>61.0 / 100</p>
+              </div>
+              <div class="rating-item">
+                <img src="./assets/tomato.svg" alt="Rotten Tomatoes" />
+                <p>46%</p>
+              </div>
+            </div>
+            <p class="genre">Action, Drama, Horror</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured-video">
+      <div class="featured-movie">
+        <h2>Exclusive Videos</h2>
+        <div class="see-more">
+          <span>See more</span>
+          <img src="./assets/see-more-icon.svg" alt="" />
+        </div>
+      </div>
+
+      <div class="movie-list">
+        <div class="movie-card">
+          <!-- <img src="./assets/lamb.png" alt="" class="movie" /> -->
+          <div class="video">
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/hnEwJKVWjFM?si=zq9c3LIYDRIwY_7U"
+              title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <p>Lamb (2021) Trailer</p>
+        </div>
+
+        <div class="movie-card">
+          <!-- <img src="./assets/The suicide sqad.png" alt="" class="movie" /> -->
+          <div class="video">
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/l-umG06tKGU?si=h5brEcPEZFlVSa9u"
+              title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <p>The Suicide Squad : John Cena Interview</p>
+        </div>
+
+        <div class="movie-card">
+          <!-- <img src="./assets/new era.png" alt="" class="movie" /> -->
+          <div class="video">
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/l-umG06tKGU?si=h5brEcPEZFlVSa9u"
+              title="YouTube video player"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <p>Will there be a new era of horror movie?</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured">
+      <div class="featured-movie">
+        <h2>Featured Casts</h2>
+        <div class="see-more">
+          <span>See more</span>
+          <img src="./assets/see-more-icon.svg" alt="" />
+        </div>
+      </div>
+
+      <div class="movie-list">
+        <div class="movie-card">
+          <img src="./assets/Keanu.png" alt="" class="movie" />
+          <p>Keanu Reeves</p>
+        </div>
+        <div class="movie-card">
+          <img src="./assets/Ryan.png" alt="" class="movie" />
+          <p>Ryan Reynolds</p>
+        </div>
+        <div class="movie-card">
+          <img src="./assets/Timothee.png" alt="" class="movie" />
+          <p>Timothée Chalamet</p>
+        </div>
+        <div class="movie-card">
+          <img src="./assets/Chloe.png" alt="" class="movie" />
+          <p>Chloë Grace Moretz</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="icons">
+        <img src="./assets/Facebook.svg" alt="" />
+        <img src="./assets/Instagram.svg" alt="" />
+        <img src="./assets/Twitter.svg" alt="" />
+        <img src="./assets/Youtube.svg" alt="" />
+      </div>
+      <div class="links">
+        <a href="">Condition of Use</a>
+        <a href="">Privacy & Policy</a>
+        <a href="">Press Room</a>
+      </div>
+      <p class="copyright">© 2021 MovieBox by Adriana Eka Prayudha</p>
+    </footer>
+  </body>
+</html>
